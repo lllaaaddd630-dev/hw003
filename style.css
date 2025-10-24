@@ -1,0 +1,530 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;800;900&display=swap");
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+button {
+  cursor: pointer;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar_links .links {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar_div {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar_div2 {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.links li a {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19.36px;
+  letter-spacing: 0.02em;
+  color: #000000;
+  transform: 0.3s linear;
+}
+
+.links li a:hover {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19.36px;
+  letter-spacing: 0.02em;
+  color: #F50E30;
+  text-decoration: underline;
+}
+
+.navbar_div2 a {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19.36px;
+  color: #000000;
+  transform: 0.3s linear;
+}
+
+.navbar_div2 a:hover {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19.36px;
+  color: #F50E30;
+}
+
+.checkbox {
+  display: none;
+}
+.tepadagi {
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.tepadagi_left h1 {
+  font-size: 52px;
+  font-weight: 900;
+  line-height: 62px;
+  color: #000000;
+}
+
+.tepadagi_btn {
+  width: 312px;
+  height: 64px;
+  border-radius: 8px;
+  background-color: #F50E30;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 28px;
+  text-align: center;
+  color: #ffffff;
+  transition: 0.3s linear;
+  border: none;
+}
+
+.tepadagi_btn:hover {
+  background-color: #FFFFFF;
+  color: #F50E30;
+  border: 2px solid #F50E30;
+}
+
+.tepadagi_left_right {
+  display: flex;
+  gap: 20px;
+}
+
+.tepadagi_left {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.skidka {
+  background-color: #F4F6F8;
+  padding: 30px;
+}
+
+.skidka_title {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  padding: 20px;
+  
+}
+
+.skidka_title h2 {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 54px;
+  text-align: center;
+  color: #000000;
+}
+
+.skidka_title h3 {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: center;
+  color: #000000;
+}
+
+.skidka_button {
+  width: 235px;
+  height: 56px;
+  border-radius: 8px;
+  background-color: #F50E30;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  text-align: center;
+  color: #FFFFFF;
+  border: none;
+  transition: 0.3s linear;
+}
+
+.skidka_button:hover {
+  background-color: #FFFFFF;
+  color: #F50E30;
+  border: 2px solid #F50E30;
+}
+
+.skidka_card {
+  width: 411px;
+  height: 264px;
+  border-radius: 20px;
+  background-color: #FFFFFF;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  transition: 0.2s linear;
+}
+
+.skidka_card:hover {
+  background-color: #F4F6F8;
+}
+
+.skidka_card h3 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 44px;
+  text-align: left;
+  color: #000000;
+}
+
+.skidka_card p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px;
+  text-align: left;
+  color: #000000;
+}
+
+.skidka_img {
+  text-align: center;
+}
+
+.skidka_cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+.about {
+  margin-bottom: 50px;
+  margin-top: 50px;
+}
+
+.about_button {
+  width: 312px;
+  height: 64px;
+  border-radius: 8px;
+  background-color: #F50E30;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 28px;
+  text-align: center;
+  color: #ffffff;
+  transition: 0.3s linear;
+  border: none;
+}
+
+.about_button:hover {
+  background-color: #FFFFFF;
+  color: #F50E30;
+  border: 2px solid #F50E30;
+}
+
+.about_inside1 img {
+  background-color: #F50E30;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.about_left_right h2 {
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 54px;
+  text-align: left;
+  color: #000000;
+}
+
+.about_left_right h3 {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+  text-align: left;
+  color: #000000;
+}
+
+.about_inside1 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.about_inside1 h3 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  text-align: left;
+  color: #000000;
+}
+
+.about_left_right {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.about_left_right h4 {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #000000;
+}
+
+.about_left_and_right {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 30px;
+  padding: 20px;
+}
+
+.about_left_left img {
+  width: 100%;
+}
+.car {
+  margin-top: 50px;
+}
+
+.car_title {
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+.car_title h2 {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 54px;
+  text-align: left;
+  color: #000000;
+}
+
+.car_title h3 {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 28px;
+  text-align: left;
+  color: #000000;
+}
+
+.car_card h3 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 36px;
+  color: #000000;
+}
+
+.car_korobka p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  color: rgba(0, 0, 0, 0.5019607843);
+}
+
+.car_card h4 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: right;
+  color: #000000;
+}
+
+.car_korobka h3 {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+  color: #000000;
+}
+
+.car_korobka h2 {
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 24px;
+  text-align: left;
+  color: #FA002C;
+}
+
+.car_button {
+  width: 363px;
+  height: 56px;
+  border-radius: 8px;
+  color: #FFFFFF;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  background-color: #FA002C;
+  transition: 0.3s linear;
+  border: none;
+}
+
+.car_button:hover {
+  color: #FA002C;
+  background-color: #FFFFFF;
+  border: 2px solid #FA002C;
+}
+
+.car_korobka .money {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: right;
+  color: #000000;
+}
+
+.car_card {
+  width: 411px;
+  height: 721px;
+  padding: 20px 24px;
+  border-radius: 20px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.car_korobka {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.car_cards {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  justify-content: space-between;
+}
+.car_km {
+  margin-top: 50px;
+  margin-bottom: 50px;
+  background-color: #F4F6F8;
+  padding: 50px;
+}
+
+.car_icons_card1 h2 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 54px;
+  text-align: left;
+  color: #000000;
+}
+
+.car_icons_card1 p {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+  color: #000000;
+}
+
+.car_icons_road1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.car_icons_road1 p {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  color: #000000;
+}
+
+.car_icons_cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.car_icons_card1 {
+  display: flex;
+  padding: 40px;
+  flex-direction: column;
+  gap: 30px;
+  width: 628px;
+  height: 516px;
+  border-radius: 20px;
+}
+
+.car_icons_km {
+  display: flex;
+  padding: 40px;
+  flex-direction: column;
+  gap: 30px;
+  width: 628px;
+  height: 516px;
+  border-radius: 20px;
+}
+
+.car_icons_km h2 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 54px;
+  text-align: left;
+  color: #000000;
+}
+
+.car_icons_km h3 {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  text-align: left;
+  color: #000000;
+}
+
+.car_icons_km .redcolor {
+  color: #F50E30;
+}
+
+.car_icons_km h4 {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 28px;
+  text-align: left;
+  color: #000000;
+}
+
+.car_icons_button {
+  width: 235px;
+  height: 56px;
+  border-radius: 8px;
+  color: #FFFFFF;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  background-color: #F50E30;
+  border: none;
+}
+
+.car_icons_button:hover {
+  color: #F50E30;
+  background-color: #FFFFFF;
+  border: 2px solid #F50E30;
+}
